@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 
-const CACHE_TTL_MS = 1000 * 60 * 60; // 1 hour
+const CACHE_TTL_MS = 1000 * 60 * 5; // 5 minutes
 
 const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -74,7 +74,7 @@ const buildEmptyYear = (year) => {
  * with 1-hour stale-while-revalidate caching and graceful fallback.
  */
 export const useGitHubActivity = (username, year) => {
-  const cacheKey = `gh_activity_v2_${username}_${year}`;
+  const cacheKey = `gh_activity_v3_${username}_${year}`;
   const [reloadToken, setReloadToken] = useState(0);
   const [state, setState] = useState(() => {
     try {

@@ -11,7 +11,7 @@ export default async function handler(req, res) {
   );
   const year = Number(req.query?.year) || new Date().getFullYear();
 
-  res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
+  res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=600');
 
   const headers = { 'User-Agent': 'sahil-portfolio' };
   const token = process.env.GITHUB_TOKEN;
@@ -93,10 +93,14 @@ export default async function handler(req, res) {
       }
     }
 
-    // Fetch public repos & recent events in parallel
+    // Fetch repos & recent events in parallel (include private events when GITHUB_TOKEN is set)
+    const eventsEndpoint = token
+      ? `https://api.github.com/users/${username}/events?per_page=15`
+      : `https://api.github.com/users/${username}/events/public?per_page=15`;
+
     const [reposRes, eventsRes] = await Promise.all([
       fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=12`, { headers }),
-      fetch(`https://api.github.com/users/${username}/events/public?per_page=10`, { headers }),
+      fetch(eventsEndpoint, { headers }),
     ]);
 
     let repos = [];
