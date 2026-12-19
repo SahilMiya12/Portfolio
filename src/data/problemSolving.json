@@ -1,0 +1,89 @@
+{
+  "lastUpdated": "2026-12-07",
+  "summary": {
+    "totalSolvedLabel": "300+",
+    "note": "Baseline from verified portfolio bio; connect handles below for live platform metrics."
+  },
+  "platforms": [
+    {
+      "id": "leetcode",
+      "name": "LeetCode",
+      "username": "Sahil_miya12",
+      "profileUrl": "https://leetcode.com/u/Sahil_miya12/",
+      "solved": null,
+      "easy": null,
+      "medium": null,
+      "hard": null,
+      "rating": "",
+      "streak": "",
+      "badge": "Primary"
+    },
+    {
+      "id": "codeforces",
+      "name": "Codeforces",
+      "username": "sahil_miya12",
+      "profileUrl": "https://codeforces.com/profile/sahil_miya12",
+      "solved": null,
+      "rating": "",
+      "streak": "",
+      "badge": "Contests"
+    },
+    {
+      "id": "codechef",
+      "name": "CodeChef",
+      "username": "sahil_miya1",
+      "profileUrl": "https://www.codechef.com/users/sahil_miya1",
+      "solved": null,
+      "rating": "",
+      "streak": "",
+      "badge": "Rated"
+    },
+    {
+      "id": "hackerrank",
+      "name": "HackerRank",
+      "username": "sahilmiyateli_21",
+      "profileUrl": "https://www.hackerrank.com/profile/sahilmiyateli_21",
+      "solved": null,
+      "rating": "",
+      "streak": "",
+      "badge": "Core"
+    }
+  ],
+  "topics": [
+    { "topic": "Arrays & Strings", "count": null, "target": 100 },
+    { "topic": "Sliding Window & Two Pointers", "count": null, "target": 60 },
+    { "topic": "Linked Lists, Stacks & Queues", "count": null, "target": 60 },
+    { "topic": "Binary Search & Backtracking", "count": null, "target": 50 },
+    { "topic": "Trees & Graphs", "count": null, "target": 80 },
+    { "topic": "Dynamic Programming & Greedy", "count": null, "target": 70 }
+  ],
+  "featuredProblems": [
+    {
+      "id": "prob-1",
+      "title": "Dynamic Programming & Memoization",
+      "platform": "LeetCode",
+      "difficulty": "Medium",
+      "topic": "Dynamic Programming",
+      "url": "https://leetcode.com/u/Sahil_miya12/",
+      "notes": "42+ problems solved across DP patterns."
+    },
+    {
+      "id": "prob-2",
+      "title": "Arrays, Hashing & Sliding Window",
+      "platform": "LeetCode",
+      "difficulty": "Medium",
+      "topic": "Arrays & Strings",
+      "url": "https://leetcode.com/u/Sahil_miya12/",
+      "notes": "189+ Array and String problems solved."
+    },
+    {
+      "id": "prob-3",
+      "title": "Two Pointers & Sorting Patterns",
+      "platform": "Codeforces",
+      "difficulty": "Medium",
+      "topic": "Greedy / Two Pointers",
+      "url": "https://codeforces.com/profile/sahil_miya12",
+      "notes": "Contest and algorithmic problem solving practice."
+    }
+  ]
+}

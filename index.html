@@ -1,16 +1,53 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <meta name="description" content="Sahil Miya - Software Engineer & Full Stack Developer">
-    <meta property="og:title" content="Sahil | Software Engineer">
-    <meta property="og:description" content="Software Engineer & Full Stack Developer">
-    <meta property="og:image" content="/images/logo.png">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Sahil | Software Engineer">
-    <link rel="icon" type="image/png" href="/images/logo.png">
-    <title>Sahil | Software Engineer</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#10100F" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersLight =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = stored === 'light' || stored === 'dark' ? stored : prefersLight ? 'light' : 'dark';
+          document.documentElement.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', theme);
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+    <meta
+      name="description"
+      content="Sahil Miya Teli - Software Engineer and Full-Stack Developer. B.E. Computer Science and Engineering at Sri Eshwar College of Engineering (Anna University)."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sahil | Software Engineering" />
+    <meta
+      property="og:description"
+      content="Full-stack software engineer building web applications, APIs, and applied machine learning tools."
+    />
+    <meta property="og:image" content="/favicon.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sahil | Software Engineering" />
+    <meta
+      name="twitter:description"
+      content="Full-stack software engineer building web applications, APIs, and applied machine learning tools."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <title>Sahil | Software Engineering</title>
   </head>
   <body>
     <div id="root"></div>

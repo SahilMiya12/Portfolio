@@ -1,0 +1,15 @@
+{
+  "name": "Sahil Miya Teli - Portfolio",
+  "short_name": "Sahil Miya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10100F",
+  "theme_color": "#10100F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
